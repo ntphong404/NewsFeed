@@ -1,0 +1,33 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Build output của các mô-đun và Kotlin
+build/
+.kotlin/
+/.idea/
+
+# Kết quả đo: chỉ giữ số liệu tổng hợp và JSON của các đợt dùng trong báo cáo (trace Perfetto ~50 GB)
+/results/*
+!/results/20261208_1426_90hz_full_partial/
+!/results/20261208_1426_60hz_partial/
+!/results/20261208_1426_90hz_none_partial/
+!/results/20261209_0002_s1check_partial/
+!/results/20261209_0008_allcool_partial/
+!/results/20261209_redmi_120hz_partial/
+/results/*/*
+!/results/*/*.json
+!/results/*/summary.md
+!/results/*/summary.csv

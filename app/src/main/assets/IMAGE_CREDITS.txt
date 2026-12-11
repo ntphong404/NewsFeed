@@ -1,0 +1,54 @@
+Ảnh minh họa: 50 ảnh chụp từ Unsplash, lấy qua https://picsum.photos (giấy phép Unsplash, dùng miễn phí).
+Mỗi ảnh tải ở 3000x2250 rồi thu về 2000x1500, JPEG chất lượng 90, baseline.
+
+File	Picsum ID	Tác giả	Nguồn
+img_01.jpg	0	Alejandro Escamilla	https://unsplash.com/photos/yC-Yzbqy7PY
+img_02.jpg	4	Alejandro Escamilla	https://unsplash.com/photos/y83Je1OC6Wc
+img_03.jpg	9	Alejandro Escamilla	https://unsplash.com/photos/ABDTiLqDhJA
+img_04.jpg	14	Paul Jarvis	https://unsplash.com/photos/IQ1kOQTJrOQ
+img_05.jpg	18	Paul Jarvis	https://unsplash.com/photos/Ps2n0rShqaM
+img_06.jpg	24	Alejandro Escamilla	https://unsplash.com/photos/cZhUxIQjILg
+img_07.jpg	29	Go Wild	https://unsplash.com/photos/V0yAek6BgGk
+img_08.jpg	37	Austin Neill	https://unsplash.com/photos/erTjj730fMk
+img_09.jpg	44	Christopher Sardegna	https://unsplash.com/photos/R1E6x8U83Ho
+img_10.jpg	50	Tyler Wanlass	https://unsplash.com/photos/L7MpmBGpM94
+img_11.jpg	59	Art Wave	https://unsplash.com/photos/algEQavPY4M
+img_12.jpg	65	Alexander Shustov	https://unsplash.com/photos/2FrX56QL7P8
+img_13.jpg	70	Dorothy Lin	https://unsplash.com/photos/OokBLPrkCNk
+img_14.jpg	76	Alexander Shustov	https://unsplash.com/photos/OxzhYtL-00Y
+img_15.jpg	90	Rula Sibai	https://unsplash.com/photos/qVj3KuEikvg
+img_16.jpg	96	Pawel Kadysz	https://unsplash.com/photos/CuFYW1c97w8
+img_17.jpg	101	Christian Bardenhorst	https://unsplash.com/photos/8lMhzUjD1Wk
+img_18.jpg	107	Lukas Schweizer	https://unsplash.com/photos/9VWOr22LhVI
+img_19.jpg	112	Zugr	https://unsplash.com/photos/kmF_Aq8gkp0
+img_20.jpg	120	Guillaume	https://unsplash.com/photos/_DA3D5P71qs
+img_21.jpg	126	Zugr	https://unsplash.com/photos/asrWX-lU3RE
+img_22.jpg	131	Charlie Foster	https://unsplash.com/photos/yPaskTQiNjA
+img_23.jpg	137	Vladimir Kramer	https://unsplash.com/photos/xzZtV9ED5Bs
+img_24.jpg	144	Mouly Kumar	https://unsplash.com/photos/TuOiIpkIea8
+img_25.jpg	151	Edoardo Loru	https://unsplash.com/photos/xPfj_Kdcal4
+img_26.jpg	157	koichi nakajima	https://unsplash.com/photos/HFbRnCjWHsk
+img_27.jpg	163	Linh Nguyen	https://unsplash.com/photos/oFAVqfTSby8
+img_28.jpg	170	Noel Lopez	https://unsplash.com/photos/LbS_k_c3BYA
+img_29.jpg	177	Danka & Peter	https://unsplash.com/photos/tvicgTdh7Fg
+img_30.jpg	183	müllermarc	https://unsplash.com/photos/k7bQqdUf954
+img_31.jpg	188	Wojtek Witkowski	https://unsplash.com/photos/1fpyA_z2woY
+img_32.jpg	193	Vadim Sherbakov	https://unsplash.com/photos/d6ebY-faOO0
+img_33.jpg	199	Beto Galetto	https://unsplash.com/photos/RL0l7Zk5PxU
+img_34.jpg	206	Philipp Reiner	https://unsplash.com/photos/qPJ6eRAMmCM
+img_35.jpg	215	Paula Borowska	https://unsplash.com/photos/04paG2PxKGs
+img_36.jpg	219	Martyn Seddon	https://unsplash.com/photos/7iB4OZDlRok
+img_37.jpg	231	Aleksandra Boguslawska	https://unsplash.com/photos/XeCvtUX-AE0
+img_38.jpg	238	Anders Jildén	https://unsplash.com/photos/yb0Qs65aZmc
+img_39.jpg	247	Georgia Dixon	https://unsplash.com/photos/wuHPFRWtDLI
+img_40.jpg	251	Tiago Gerken	https://unsplash.com/photos/b7g3wVqr1gU
+img_41.jpg	257	Emanuele Pinna	https://unsplash.com/photos/3EYK2njhLxc
+img_42.jpg	265	Chris Liu-Beers	https://unsplash.com/photos/SOx0JJK_P-g
+img_43.jpg	270	Victoria Alexander	https://unsplash.com/photos/TXG9VLN1J9U
+img_44.jpg	275	davide ragusa	https://unsplash.com/photos/ATutAPqj4zw
+img_45.jpg	280	Jay Wennington	https://unsplash.com/photos/yIDqQ15KgRI
+img_46.jpg	287	Aleksandra Boguslawska	https://unsplash.com/photos/c54ZhWDLEDo
+img_47.jpg	292	Webvilla	https://unsplash.com/photos/hv1MrBzGGNY
+img_48.jpg	296	Greg Shield	https://unsplash.com/photos/Du30R57aCyM
+img_49.jpg	304	Drew Patrick Miller	https://unsplash.com/photos/_o6AAx9dl_Y
+img_50.jpg	312	Sonja Langford	https://unsplash.com/photos/RQHzRELE2Ss

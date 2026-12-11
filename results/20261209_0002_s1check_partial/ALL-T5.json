@@ -1,0 +1,145 @@
+{
+    "context": {
+        "build": {
+            "brand": "google",
+            "device": "panther",
+            "fingerprint": "google/panther/panther:16/CP1A.260305.018/14887507:user/release-keys",
+            "id": "CP1A.260305.018",
+            "model": "Pixel 7",
+            "type": "user",
+            "version": {
+                "codename": "REL",
+                "sdk": 36
+            }
+        },
+        "cpuCoreCount": 8,
+        "cpuLocked": false,
+        "cpuMaxFreqHz": 2850000000,
+        "memTotalBytes": 7826784256,
+        "sustainedPerformanceModeEnabled": false,
+        "artMainlineVersion": 373041800,
+        "osCodenameAbbreviated": "REL",
+        "compilationMode": "run-from-apk",
+        "payload": {}
+    },
+    "benchmarks": [
+        {
+            "name": "s1_coldStartup",
+            "params": {},
+            "className": "vn.edu.kma.newsfeed.benchmark.FeedBenchmarks",
+            "totalRunTimeNs": 46352406720,
+            "metrics": {
+                "NF_ParseJsonCount": {
+                    "minimum": 1.0,
+                    "maximum": 1.0,
+                    "median": 1.0,
+                    "coefficientOfVariation": 0.0,
+                    "runs": [
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0
+                    ]
+                },
+                "NF_ParseJsonSumMs": {
+                    "minimum": 4.279541,
+                    "maximum": 7.34078,
+                    "median": 4.8395795,
+                    "coefficientOfVariation": 0.2100455879912873,
+                    "runs": [
+                        4.427083,
+                        4.522583,
+                        7.34078,
+                        4.554647,
+                        6.932454,
+                        5.177328,
+                        4.326904,
+                        5.124512,
+                        4.279541,
+                        5.676921
+                    ]
+                },
+                "timeToInitialDisplayMs": {
+                    "minimum": 379.054647,
+                    "maximum": 521.567424,
+                    "median": 421.2756145,
+                    "coefficientOfVariation": 0.09497208880137928,
+                    "runs": [
+                        438.119669,
+                        521.567424,
+                        456.342855,
+                        426.940104,
+                        407.23763,
+                        460.062338,
+                        415.611125,
+                        406.128134,
+                        396.526937,
+                        379.054647
+                    ]
+                }
+            },
+            "sampledMetrics": {},
+            "warmupIterations": 0,
+            "repeatIterations": 10,
+            "thermalThrottleSleepSeconds": 0,
+            "profilerOutputs": [
+                {
+                    "type": "PerfettoTrace",
+                    "label": "Trace Iteration 0",
+                    "filename": "FeedBenchmarks_s1_coldStartup_iter000_2026-12-08-17-02-56.perfetto-trace"
+                },
+                {
+                    "type": "PerfettoTrace",
+                    "label": "Trace Iteration 1",
+                    "filename": "FeedBenchmarks_s1_coldStartup_iter001_2026-12-08-17-03-01.perfetto-trace"
+                },
+                {
+                    "type": "PerfettoTrace",
+                    "label": "Trace Iteration 2",
+                    "filename": "FeedBenchmarks_s1_coldStartup_iter002_2026-12-08-17-03-04.perfetto-trace"
+                },
+                {
+                    "type": "PerfettoTrace",
+                    "label": "Trace Iteration 3",
+                    "filename": "FeedBenchmarks_s1_coldStartup_iter003_2026-12-08-17-03-09.perfetto-trace"
+                },
+                {
+                    "type": "PerfettoTrace",
+                    "label": "Trace Iteration 4",
+                    "filename": "FeedBenchmarks_s1_coldStartup_iter004_2026-12-08-17-03-13.perfetto-trace"
+                },
+                {
+                    "type": "PerfettoTrace",
+                    "label": "Trace Iteration 5",
+                    "filename": "FeedBenchmarks_s1_coldStartup_iter005_2026-12-08-17-03-17.perfetto-trace"
+                },
+                {
+                    "type": "PerfettoTrace",
+                    "label": "Trace Iteration 6",
+                    "filename": "FeedBenchmarks_s1_coldStartup_iter006_2026-12-08-17-03-21.perfetto-trace"
+                },
+                {
+                    "type": "PerfettoTrace",
+                    "label": "Trace Iteration 7",
+                    "filename": "FeedBenchmarks_s1_coldStartup_iter007_2026-12-08-17-03-25.perfetto-trace"
+                },
+                {
+                    "type": "PerfettoTrace",
+                    "label": "Trace Iteration 8",
+                    "filename": "FeedBenchmarks_s1_coldStartup_iter008_2026-12-08-17-03-29.perfetto-trace"
+                },
+                {
+                    "type": "PerfettoTrace",
+                    "label": "Trace Iteration 9",
+                    "filename": "FeedBenchmarks_s1_coldStartup_iter009_2026-12-08-17-03-33.perfetto-trace"
+                }
+            ]
+        }
+    ]
+}

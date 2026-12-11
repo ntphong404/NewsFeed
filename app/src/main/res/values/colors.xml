@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Nền cửa sổ. Phiên bản B0 để nguyên nền này (một lớp vẽ chồng); T6 gỡ bỏ trong MainActivity. -->
+    <color name="window_paper">#FFF4EFE4</color>
+</resources>
